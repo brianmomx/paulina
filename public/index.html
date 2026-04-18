@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paulina Cano | Psicología y Musicoterapia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@200;300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="atmosphere" aria-hidden="true">
+    <div class="atm-ring atm-ring--1"></div>
+    <div class="atm-ring atm-ring--2"></div>
+    <div class="atm-ring atm-ring--3"></div>
+    <div class="stars" id="stars"></div>
+  </div>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <span class="header-label">Paulina Cano | Musicoterapeuta Clínica</span>
+      <nav class="header-nav" aria-label="Navegación principal">
+        <a href="#quien-soy-section" class="nav-link">Quién soy</a>
+        <a href="#globe-section" class="nav-link">Explorar</a>
+        <a href="#musicoterapia-section" class="nav-link">Musicoterapia</a>
+        <a href="#neurodiversidad-section" class="nav-link">Neurodiversidad</a>
+        <a href="#cerebro-section" class="nav-link">Música y cerebro</a>
+        <a href="#servicios-section" class="nav-link">Servicios</a>
+        <a href="#hablamos-section" class="nav-link nav-link--cta">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ── HERO ── -->
+    <section class="hero" aria-label="Introducción">
+      <div class="hero-inner">
+        <div class="hero-logo-wrap">
+          <div class="hero-notes-ring" id="heroNotesRing" aria-hidden="true"></div>
+          <img src="https://i.imgur.com/XeOihhB.png" alt="Paulina Cano" class="hero-logo" />
+        </div>
+        <h1 class="hero-title">Paulina <em>Cano</em></h1>
+        <p class="hero-eyebrow">Psicología · Neurodiversidad · Musicoterapia</p>
+        <div class="hero-cta">
+          <button class="btn-primary" onclick="document.getElementById('globe-section').scrollIntoView({behavior:'smooth'})">
+            <span>Ver mapa de experiencia</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2l6 6-6 6M2 8h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── QUIÉN SOY ── -->
+    <section id="quien-soy-section" class="quien-soy" aria-label="Quién soy">
+      <div class="quien-soy-inner">
+        <div class="quien-label-col">
+          <h2 class="quien-label-text">¿Quién<br/><em>soy?</em></h2>
+        </div>
+        <div class="quien-content-col">
+          <p class="quien-intro">Licenciada en Psicología por la Universidad Autónoma de Baja California (UABC) y Musicoterapeuta adjunta en el Centro Mexicano de Musicoterapia (CMM) desde 2024, actualmente cursando el Máster en Musicoterapia en la Universidad Internacional de La Rioja (UNIR).</p>
+          <p class="quien-intro">Mis estudios musicales comenzaron en 2015 con el violonchelo bajo la guía de la Maestra Victoria Getman en la Sinfónica Juvenil de Tijuana. Cuento con una sólida base clínica en intervención en crisis y psicoterapia, construida en instituciones como la Cruz Roja Mexicana, y he completado los diplomados en Musicoterapia por el CMM (2022), el CEMCV (2023) y la Universidad Panamericana (2025).</p>
+          <p class="quien-intro">Mi formación continua incluye prácticas internacionales en España —Barcelona y Salamanca— y nacionales en la FAM UNAM, Spectrum Therapy Center y la Clínica Afasia Contacto. Actualmente, desde Tijuana, dirijo el Departamento de Musicoterapia en La Granja InTEAgral para infancias con TEA y formo parte del equipo multidisciplinar del Centro Cultural AKASHA como musicoterapeuta.</p>
+          <div class="quien-grid">
+            <div class="quien-card">
+              <span class="quien-card-tag">Formación académica</span>
+              <ul class="quien-list">
+                <li><strong>Licenciada en Psicología</strong> — UABC, 2024<span>Intercambio en IPN · Prácticas en Cruz Roja Mexicana y Centro de Atención Integral a la Salud</span></li>
+                <li><strong>Diplomado en Musicoterapia Clínica</strong> — Centro Mexicano de Musicoterapia, 2022<span>Barcelona: Universitat de Barcelona, Institut Català de Musicoterapia, Hospital del Mar, Afibrosal. CDMX: Spectrum Therapy Center, Facultad de Música UNAM.</span></li>
+                <li><strong>Diplomado en Musicoterapia Clínica Hospitalaria</strong> — Universidad Panamericana, 2025<span>Sesiones privadas · Rehabilitación vocal · Clínica Afasia Contacto</span></li>
+                <li><strong>Diplomado en Musicoterapia Multidisciplinaria</strong> — Centro de Estudios Musicales Contemporáneos de Veracruz, 2023</li>
+              </ul>
+            </div>
+            <div class="quien-card">
+              <span class="quien-card-tag">Experiencia profesional</span>
+              <ul class="quien-list">
+                <li><strong>Directora del Dpto. de Musicoterapia</strong> — La Granja InTEAgral<span>Feb. 2022 – Actual · Programa terapéutico para infancias con TEA</span></li>
+                <li><strong>Musicoterapeuta adjunta y Community Manager</strong> — Centro Mexicano de Musicoterapia<span>Ago. 2024 – Actual</span></li>
+                <li><strong>Musicoterapeuta</strong> — Centro Cultural AKASHA</li>
+                <li><strong>Voluntaria en Psicología</strong> — Cruz Roja Mexicana, Tijuana<span>Mayo 2023 – Actual · Intervención en crisis, psicometría, psicoterapia</span></li>
+                <li><strong>Violonchelista</strong> — Sinfónica Juvenil de Tijuana, 2016</li>
+              </ul>
+            </div>
+            <div class="quien-card">
+              <span class="quien-card-tag">Ponencias y congresos</span>
+              <ul class="quien-list">
+                <li>IX Congreso Latinoamericano de Musicoterapia — <em>Ponente</em></li>
+                <li>1er Congreso de Educación y Neurodiversidad, Tijuana — <em>Panelista</em></li>
+                <li>1ra, 2da y 3ra Jornada Nacional de Musicoterapia</li>
+                <li>1er Simposio Internacional de Musicoterapia "Aislamiento y Resiliencia"</li>
+              </ul>
+            </div>
+            <div class="quien-card">
+              <span class="quien-card-tag">Idiomas y cursos</span>
+              <ul class="quien-list">
+                <li><strong>Inglés C1</strong> — Certificación SDSU LEADERS</li>
+                <li>Evaluación psicológica infantil del TDAH — IIESBC</li>
+                <li>Evaluación musicoterapéutica en Adultos Mayores (escala SEMPA)</li>
+                <li>Música, Imaginación y Creatividad — Fundación Mozcalti</li>
+                <li>Taller de Musicoterapia — CUT Universidad</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── GLOBO ── -->
+    <section id="globe-section" class="globe-section" aria-label="Globo terráqueo interactivo">
+      <div class="globe-section-inner">
+        <aside class="info-panel" aria-label="Panel de información">
+          <div class="info-panel-inner">
+            <div class="panel-chip"><span class="chip-dot" aria-hidden="true"></span>Mapa de Experiencia</div>
+            <h2 class="panel-title">Presencia<br/><em>Internacional</em></h2>
+            <p class="panel-desc">Gira el modelo interactivo y selecciona los marcadores para explorar las sedes de formación académica, prácticas supervisadas y desempeño clínico.</p>
+            <p class="panel-desc panel-desc--secondary">Cada punto representa un paso en la especialización: desde la intervención en crisis hasta la musicoterapia neurológica y clínica.</p>
+            <div class="legend" role="list">
+              <div class="legend-item" role="listitem"><span class="legend-dot" aria-hidden="true"></span><span class="legend-text">Sede Académica o Clínica</span></div>
+              <div class="legend-item" role="listitem"><span class="legend-line" aria-hidden="true"></span><span class="legend-text">Conexión de desarrollo profesional</span></div>
+            </div>
+            <div class="stats-grid" role="list">
+              <div class="stat-item" role="listitem"><span class="stat-number" id="stat-countries">4</span><span class="stat-label">Países</span></div>
+              <div class="stat-item" role="listitem"><span class="stat-number" id="stat-areas">7</span><span class="stat-label">Ciudades</span></div>
+              <div class="stat-item" role="listitem"><span class="stat-number" id="stat-goal">8+</span><span class="stat-label">Años Exp.</span></div>
+            </div>
+            <div class="panel-instruction" aria-live="polite">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.2"/><path d="M7 6v4M7 4.5v.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+              Haz clic en un punto para ver los detalles
+            </div>
+          </div>
+        </aside>
+        <div class="globe-container">
+          <div class="globe-wrapper" id="globe-wrapper-id" style="width:100%;max-width:600px;height:600px;position:relative;margin:0 auto;">
+            <div id="globeViz" style="width:100%;height:100%;position:absolute;top:0;left:0;z-index:10;"></div>
+            <div class="globe-glow" style="position:absolute;inset:-15%;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(150,80,220,0.15) 0%,rgba(80,40,140,0.08) 40%,transparent 70%);z-index:1;pointer-events:none;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TIMELINE — pegado al globo ── -->
+    <section class="timeline-strip" aria-label="Línea de tiempo">
+      <div class="timeline-inner">
+        <p class="timeline-eyebrow">Hitos Académicos y Clínicos</p>
+        <div class="timeline-items" role="list">
+          <div class="timeline-item" role="listitem"><span class="tl-year">2016</span><span class="tl-place">Tijuana</span><span class="tl-desc">Violonchelista · Sinfónica Juvenil</span></div>
+          <div class="tl-connector" aria-hidden="true"></div>
+          <div class="timeline-item" role="listitem"><span class="tl-year">2022</span><span class="tl-place">CDMX / Barcelona</span><span class="tl-desc">Especialidad MT Clínica y Prácticas</span></div>
+          <div class="tl-connector" aria-hidden="true"></div>
+          <div class="timeline-item" role="listitem"><span class="tl-year">2023</span><span class="tl-place">Veracruz</span><span class="tl-desc">MT Multidisciplinaria</span></div>
+          <div class="tl-connector" aria-hidden="true"></div>
+          <div class="timeline-item" role="listitem"><span class="tl-year">2024</span><span class="tl-place">UABC Tijuana</span><span class="tl-desc">Licenciatura en Psicología</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── QUÉ ES LA MUSICOTERAPIA ── -->
+    <section id="musicoterapia-section" class="mt-section" aria-label="Qué es la musicoterapia">
+      <div class="mt-inner">
+        <div class="mt-notes-wrap">
+          <div class="mt-notes-ring" aria-hidden="true" id="notesRing"></div>
+          <div class="mt-content">
+            <div class="mt-header">
+              <p class="mt-eyebrow">Disciplina clínica basada en evidencia</p>
+              <h2 class="mt-title">¿Qué es la <em>Musicoterapia?</em></h2>
+            </div>
+
+            <div class="mt-body">
+              <p class="mt-def">La musicoterapia utiliza la música con un propósito terapéutico para apoyar el desarrollo, la salud y el bienestar de las personas. A través del sonido, el ritmo, la melodía y la armonía, se trabajan objetivos individualizados en ámbitos médicos, educativos y cotidianos.</p>
+
+              <blockquote class="mt-quote">
+                "El uso profesional de la música y sus elementos (sonido, ritmo, melodía, armonía) como intervención en entornos médicos, educativos y cotidianos. Su objetivo es optimizar la calidad de vida y mejorar la salud física, social, comunicativa, emocional, intelectual y espiritual de individuos, grupos o comunidades."
+                <cite>— Federación Mundial de Musicoterapia (WFMT, 2011)</cite>
+              </blockquote>
+
+              <div class="mt-two-col">
+                <div>
+                  <p class="mt-col-title">¿Cómo funciona?</p>
+                  <p class="mt-def">Sus aplicaciones abarcan desde el acompañamiento a infancias con neurodiversidad (TEA, TDAH) hasta la rehabilitación neurológica en adultos, el manejo del dolor, la salud mental y el bienestar en adultos mayores.</p>
+                </div>
+                <div>
+                  <p class="mt-col-title">Áreas de intervención</p>
+                  <div class="mt-pills">
+                    <span class="mt-pill">Neurodiversidad</span>
+                    <span class="mt-pill">Rehabilitación neurológica</span>
+                    <span class="mt-pill">Salud mental</span>
+                    <span class="mt-pill">Intervención en crisis</span>
+                    <span class="mt-pill">Adultos mayores</span>
+                    <span class="mt-pill">Desarrollo emocional</span>
+                    <span class="mt-pill">Manejo del dolor</span>
+                    <span class="mt-pill">Rehabilitación vocal</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── QUÉ ES LA NEURODIVERSIDAD ── -->
+    <section id="neurodiversidad-section" class="neuro-section" aria-label="Qué es la Neurodiversidad">
+      <div class="neuro-inner">
+
+        <div class="neuro-label-col">
+          <h2 class="neuro-label-text">¿Qué es la<br/><em>Neuro&shy;diversidad?</em></h2>
+        </div>
+
+        <div class="neuro-content">
+          <p class="neuro-intro">
+            La neurodiversidad es un concepto creado por la Dra. Judy Singer en 1998 que reconoce la <em>variación infinita del funcionamiento de los cerebros y las mentes humanas</em>. No existe un único tipo de cerebro "correcto": cada persona procesa el mundo de una manera única y válida.
+          </p>
+
+          <!-- Mapa de conceptos -->
+          <div class="concept-map">
+
+            <!-- NEURODIVERSIDAD -->
+            <div class="concept-card concept-card--nd">
+              <div class="concept-label">
+                <span class="concept-emoji">🌍</span>
+                Neurodiversidad
+              </div>
+              <div class="concept-body">
+                <p>Es un concepto creado por la Dra. Judy Singer en 1998. Refiere a la <em>variación infinita del funcionamiento de los cerebros y las mentes humanas</em>.</p>
+                <p>Es el término paraguas: <em>todos los seres humanos somos neurodiversos</em>, con nuestras distintas formas de ser y procesar el mundo.</p>
+              </div>
+            </div>
+
+            <!-- NEURODIVERGENTES -->
+            <div class="concept-card concept-card--ndiv">
+              <div class="concept-label">
+                <span class="concept-emoji">🌻</span>
+                Neurodivergentes
+              </div>
+              <div class="concept-body">
+                <p>Personas que tienen un <em>funcionamiento neurocognitivo diferente al de la mayoría</em>. Muchas veces piensan, sienten y/o ven el mundo de otra manera.</p>
+                <p><em>Ser neurodivergente no significa estar enfermo.</em> Son variaciones naturales del desarrollo humano.</p>
+                <div class="concept-tags">
+                  <span class="concept-tag">Autismo · TEA</span>
+                  <span class="concept-tag">TDAH</span>
+                  <span class="concept-tag">Dislexia</span>
+                  <span class="concept-tag">Dispraxia</span>
+                  <span class="concept-tag">Superdotación</span>
+                  <span class="concept-tag">Discalculia</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- NEUROTÍPICOS -->
+            <div class="concept-card concept-card--nt">
+              <div class="concept-label">
+                <span class="concept-emoji">🌿</span>
+                Neurotípicos
+              </div>
+              <div class="concept-body">
+                <p>Personas que comparten un <em>funcionamiento neurocognitivo similar al de la mayoría</em> de la población.</p>
+                <p>Es el punto de referencia convencional. Comprender este contexto ayuda a valorar la riqueza que aportan quienes procesan el mundo de manera distinta.</p>
+              </div>
+            </div>
+
+            <!-- NEURODIVERSOS -->
+            <div class="concept-card concept-card--ndv">
+              <div class="concept-label">
+                <span class="concept-emoji">🤝</span>
+                Neurodiversos
+              </div>
+              <div class="concept-body">
+                <p><em>Somos todos los seres humanos</em>, con nuestras distintas formas de ser, sentir y procesar el mundo.</p>
+                <p>La neurodiversidad no es un problema a resolver: es una <em>fortaleza colectiva</em> que enriquece a las familias, las aulas y las comunidades.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── MÚSICA EN EL CEREBRO NEURODIVERGENTE ── -->
+    <section id="cerebro-section" class="cerebro-section" aria-label="Música y cerebro neurodivergente">
+      <div class="cerebro-inner">
+        <div class="cerebro-wrap">
+          <div class="cerebro-glow-ring" aria-hidden="true"></div>
+
+          <div class="cerebro-content">
+
+            <div class="cerebro-header">
+              <p class="cerebro-eyebrow">Neurociencia de la música</p>
+              <h2 class="cerebro-title">¿Qué hace la música en el <em>cerebro neurodivergente?</em></h2>
+              <p class="cerebro-lead">La música es uno de los estímulos más complejos que puede procesar el cerebro humano: activa simultáneamente redes auditivas, motoras, emocionales y lingüísticas. En cerebros neurodivergentes, estos efectos tienen implicaciones clínicas profundas y respaldadas por la neurociencia.</p>
+            </div>
+
+            <div class="cerebro-grid">
+
+              <div class="cerebro-card">
+                <div class="cerebro-card-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                    <circle cx="11" cy="11" r="3"/>
+                    <path d="M11 2v3M11 17v3M2 11h3M17 11h3"/>
+                    <path d="M4.6 4.6l2.1 2.1M15.3 15.3l2.1 2.1M17.4 4.6l-2.1 2.1M6.7 15.3l-2.1 2.1"/>
+                  </svg>
+                </div>
+                <div class="cerebro-card-body">
+                  <p class="cerebro-card-name">Dopamina y sistema de recompensa</p>
+                  <p class="cerebro-card-desc">La música activa el sistema mesolímbico, desencadenando la liberación de dopamina. En el cerebro con TDAH, donde la regulación dopaminérgica es irregular, la música ofrece una vía predecible y no farmacológica de estimulación del circuito de recompensa, mejorando la motivación y la atención sostenida.</p>
+                  <div class="cerebro-card-tags"><span class="cerebro-tag">TDAH</span><span class="cerebro-tag">Motivación</span><span class="cerebro-tag">Atención</span></div>
+                </div>
+              </div>
+
+              <div class="cerebro-card">
+                <div class="cerebro-card-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                    <path d="M1 7.5c1.2-2.5 2.2-2.5 3.5 0s2.2 2.5 3.5 0 2.2-2.5 3.5 0 2.2 2.5 3.5 0S17 5 21 7.5"/>
+                    <path d="M1 14.5c1.2-2.5 2.2-2.5 3.5 0s2.2 2.5 3.5 0 2.2-2.5 3.5 0 2.2 2.5 3.5 0S17 12 21 14.5"/>
+                  </svg>
+                </div>
+                <div class="cerebro-card-body">
+                  <p class="cerebro-card-name">Sincronización neuronal (entrainment)</p>
+                  <p class="cerebro-card-desc">El ritmo musical sincroniza las oscilaciones neurales en distintas regiones cerebrales. Este fenómeno, conocido como <em>entrainment</em>, mejora la organización temporal del procesamiento sensorial y la atención, áreas que suelen presentar irregularidades en el TDAH y el autismo.</p>
+                  <div class="cerebro-card-tags"><span class="cerebro-tag">TDAH</span><span class="cerebro-tag">TEA</span><span class="cerebro-tag">Procesamiento sensorial</span></div>
+                </div>
+              </div>
+
+              <div class="cerebro-card">
+                <div class="cerebro-card-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12.5 2L5 13h7l-2.5 7L20 9h-7l4.5-7z"/>
+                  </svg>
+                </div>
+                <div class="cerebro-card-body">
+                  <p class="cerebro-card-name">Funciones ejecutivas</p>
+                  <p class="cerebro-card-desc">Escuchar y producir música activa la corteza prefrontal y el cerebelo, estructuras clave en la memoria de trabajo, la planificación y el control de impulsos. La Musicoterapia Neurológica (NMT) aprovecha estas vías para intervenir directamente en condiciones donde las funciones ejecutivas están comprometidas.</p>
+                  <div class="cerebro-card-tags"><span class="cerebro-tag">TDAH</span><span class="cerebro-tag">Memoria de trabajo</span><span class="cerebro-tag">NMT</span></div>
+                </div>
+              </div>
+
+              <div class="cerebro-card">
+                <div class="cerebro-card-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                    <circle cx="11" cy="11" r="2"/>
+                    <circle cx="3.5" cy="3.5" r="1.5"/>
+                    <circle cx="18.5" cy="3.5" r="1.5"/>
+                    <circle cx="3.5" cy="18.5" r="1.5"/>
+                    <circle cx="18.5" cy="18.5" r="1.5"/>
+                    <path d="M9.6 9.6L4.9 4.9M12.4 9.6l4.7-4.7M9.6 12.4L4.9 17.1M12.4 12.4l4.7 4.7"/>
+                  </svg>
+                </div>
+                <div class="cerebro-card-body">
+                  <p class="cerebro-card-name">Neuroplasticidad</p>
+                  <p class="cerebro-card-desc">La música es uno de los activadores más potentes de neuroplasticidad: la capacidad del cerebro de reorganizarse y formar nuevas conexiones. Al comprometer simultáneamente múltiples redes corticales, fomenta la reorganización funcional, un mecanismo clave en la rehabilitación neurológica y el desarrollo cognitivo.</p>
+                  <div class="cerebro-card-tags"><span class="cerebro-tag">Rehabilitación</span><span class="cerebro-tag">Desarrollo cognitivo</span></div>
+                </div>
+              </div>
+
+              <div class="cerebro-card">
+                <div class="cerebro-card-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                    <circle cx="4.5" cy="11" r="2.5"/>
+                    <circle cx="17.5" cy="11" r="2.5"/>
+                    <path d="M7 11h8"/>
+                    <path d="M10 5.5c1 2 1 9 0 11"/>
+                    <path d="M12 5.5c-1 2-1 9 0 11"/>
+                  </svg>
+                </div>
+                <div class="cerebro-card-body">
+                  <p class="cerebro-card-name">Comunicación y vínculo social</p>
+                  <p class="cerebro-card-desc">Hacer música en grupo activa el sistema de neuronas espejo y promueve la liberación de oxitocina, facilitando la sincronía emocional y la comunicación no verbal. En personas con TEA, la música puede convertirse en un puente hacia la interacción social sin la sobrecarga del lenguaje verbal convencional.</p>
+                  <div class="cerebro-card-tags"><span class="cerebro-tag">TEA</span><span class="cerebro-tag">Comunicación</span><span class="cerebro-tag">Vínculo</span></div>
+                </div>
+              </div>
+
+              <div class="cerebro-card">
+                <div class="cerebro-card-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M1 11h3.5l2-4 3.5 9 2.5-7 1.5 3 1.5-2H21"/>
+                  </svg>
+                </div>
+                <div class="cerebro-card-body">
+                  <p class="cerebro-card-name">Regulación emocional</p>
+                  <p class="cerebro-card-desc">La música modula el sistema límbico y reduce los niveles de cortisol (hormona del estrés), actuando como regulador emocional. Para personas neurodivergentes, que frecuentemente experimentan mayor intensidad emocional y dificultades de regulación, la música ofrece un medio de autorregulación accesible y personalizable.</p>
+                  <div class="cerebro-card-tags"><span class="cerebro-tag">TEA</span><span class="cerebro-tag">TDAH</span><span class="cerebro-tag">Autorregulación</span></div>
+                </div>
+              </div>
+
+            </div>
+
+            <p class="cerebro-ref">Referencias: Koelsch, S. (2014). <em>Brain and music</em>. Nature Reviews Neuroscience. · Thaut, M. H. & Hoemberg, V. (Eds.) (2014). <em>Handbook of Neurologic Music Therapy</em>. Oxford University Press. · Molnar-Szakacs, I. & Heaton, P. (2012). Music: a unique window into the world of autism. <em>Annals of the New York Academy of Sciences</em>, 1252(1). · Srinivasan, S. M. & Bhat, A. N. (2013). A review of "music and movement" therapies for children with autism. <em>Frontiers in Integrative Neuroscience</em>.</p>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SERVICIOS ── -->
+    <section id="servicios-section" class="servicios-section" aria-label="Servicios">
+      <div class="servicios-inner">
+
+        <div class="servicios-header">
+          <p class="servicios-eyebrow">¿En qué puedo acompañarte?</p>
+          <h2 class="servicios-title">Ser<em>vicios</em></h2>
+        </div>
+
+        <div class="servicios-grid">
+
+          <!-- 01 · Neurodivergencias -->
+          <article class="serv-card serv-card--gold">
+            <div class="serv-watermark" aria-hidden="true">01</div>
+            <div class="serv-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="8" cy="6" r="3"/>
+                <path d="M2 19c0-3.3 2.7-6 6-6"/>
+                <path d="M15 4v5"/>
+                <path d="M17.5 4v3.5"/>
+                <circle cx="13.5" cy="9.5" r="1.5" fill="currentColor" stroke="none"/>
+                <circle cx="16" cy="8" r="1.5" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <span class="serv-badge">Presencial · Tijuana</span>
+            <h3 class="serv-name">Abordaje a Neurodivergencias</h3>
+            <p class="serv-sub">Infancia y Adolescencia</p>
+            <p class="serv-intro">Un espacio diseñado para acompañar el desarrollo desde el respeto a la singularidad de cada persona.</p>
+            <ul class="serv-list">
+              <li class="serv-item">
+                <span class="serv-item-name">TEA y Síndrome de Down</span>
+                <span class="serv-item-desc">Procesos enfocados en la comunicación, la autonomía y la integración sensorial a través de experiencias musicales.</span>
+              </li>
+              <li class="serv-item">
+                <span class="serv-item-name">Apoyo en TDAH</span>
+                <span class="serv-item-desc">Uso del ritmo y la estructura musical para fortalecer la atención sostenida y el control de impulsos.</span>
+              </li>
+              <li class="serv-item">
+                <span class="serv-item-name">Desarrollo Madurativo</span>
+                <span class="serv-item-desc">Estimulación integral para alcanzar hitos del desarrollo en un ambiente lúdico y seguro.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- 02 · Rehabilitación -->
+          <article class="serv-card serv-card--blue">
+            <div class="serv-watermark" aria-hidden="true">02</div>
+            <div class="serv-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 11h3l2-5 3.5 10 2.5-7 1.5 3.5 1.5-2H20"/>
+                <path d="M5.5 17c-1.5 2-2 3.5-2 3.5s4.5-2.5 7.5-7c3 4.5 7.5 7 7.5 7S18 20 16.5 17"/>
+              </svg>
+            </div>
+            <span class="serv-badge">Presencial · Tijuana</span>
+            <h3 class="serv-name">Rehabilitación y Bienestar</h3>
+            <p class="serv-sub">Adultos y Adultos Mayores</p>
+            <p class="serv-intro">Intervenciones enfocadas en recuperar, mantener o mejorar funciones afectadas por condiciones neurológicas o el paso del tiempo.</p>
+            <ul class="serv-list">
+              <li class="serv-item">
+                <span class="serv-item-name">Rehabilitación Neurológica</span>
+                <span class="serv-item-desc">Uso de la música como mediador para la recuperación de funciones motoras, del lenguaje y cognitivas (secuelas de EVC, Parkinson o lesiones cerebrales).</span>
+              </li>
+              <li class="serv-item">
+                <span class="serv-item-name">Salud Cognitiva en el Adulto Mayor</span>
+                <span class="serv-item-desc">Estimulación de la memoria y funciones ejecutivas para un envejecimiento activo.</span>
+              </li>
+              <li class="serv-item">
+                <span class="serv-item-name">Intervención en Crisis y Duelo</span>
+                <span class="serv-item-desc">Acompañamiento profesional en momentos de pérdida o transiciones vitales complejas.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- 03 · Consultoría -->
+          <article class="serv-card serv-card--teal">
+            <div class="serv-watermark" aria-hidden="true">03</div>
+            <div class="serv-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 7l9-5 9 5v1L11 13 2 8V7z"/>
+                <path d="M2 8v7l9 5 9-5V8"/>
+                <path d="M11 13v7"/>
+              </svg>
+            </div>
+            <span class="serv-badge">Online · Presencial</span>
+            <h3 class="serv-name">Consultoría y Formación</h3>
+            <p class="serv-sub">Para profesionales y familias</p>
+            <p class="serv-intro">Acompañamiento para quienes desean profundizar en el campo de la Musicoterapia o difundir su impacto en su entorno.</p>
+            <ul class="serv-list">
+              <li class="serv-item">
+                <span class="serv-item-name">Asesorías Formativas</span>
+                <span class="serv-item-desc">Orientación para estudiantes y profesionales interesados en la ruta académica y profesional de la Musicoterapia.</span>
+              </li>
+              <li class="serv-item">
+                <span class="serv-item-name">Conferencias para Apoyo Social</span>
+                <span class="serv-item-desc">Charlas dirigidas a redes de apoyo (familias, médicos y terapeutas) sobre el impacto clínico de la música.</span>
+              </li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── HABLAMOS / CONTACTO ── -->
+    <section id="hablamos-section" class="hablamos-section" aria-label="Contacto">
+      <div class="hablamos-inner">
+        <div class="hablamos-wrap">
+          <div class="hablamos-glow" aria-hidden="true"></div>
+
+          <div class="hablamos-content">
+
+            <div class="hablamos-header">
+              <p class="hablamos-eyebrow">Contacto</p>
+              <h2 class="hablamos-title">¿<em>Hablamos?</em></h2>
+              <p class="hablamos-lead">Si sientes que es el momento de integrar la música en tu proceso de bienestar o profesional, me encantará escucharte.</p>
+            </div>
+
+            <div class="hablamos-grid">
+
+              <!-- Formulario de contacto -->
+              <div class="hablamos-card">
+                <span class="hablamos-card-tag">Consultas e información académica</span>
+                <p class="hablamos-card-desc">¿Te interesa saber más sobre qué es la Musicoterapia o cómo iniciar tu propia formación en esta disciplina? Me encanta compartir recursos y orientar a quienes desean explorar este camino.</p>
+                <form class="contact-form" id="contactForm">
+                  <div class="contact-field">
+                    <label for="contactNombre">Nombre</label>
+                    <input type="text" id="contactNombre" name="nombre" placeholder="Tu nombre completo" required />
+                  </div>
+                  <div class="contact-field">
+                    <label for="contactCorreo">Correo electrónico</label>
+                    <input type="email" id="contactCorreo" name="correo" placeholder="tu@correo.com" required />
+                  </div>
+                  <div class="contact-field">
+                    <label for="contactTelefono">Teléfono <span class="contact-field-optional">(opcional)</span></label>
+                    <input type="tel" id="contactTelefono" name="telefono" placeholder="+52 664 000 0000" />
+                  </div>
+                  <div class="contact-field">
+                    <label for="contactMensaje">Mensaje</label>
+                    <textarea id="contactMensaje" name="mensaje" rows="4" placeholder="¿En qué puedo ayudarte?" required></textarea>
+                  </div>
+                  <p class="contact-error" id="contactError" aria-live="polite"></p>
+                  <button type="submit" class="contact-submit" id="contactSubmit">
+                    <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true" class="contact-submit-icon"><path d="M13.5 1.5L1.5 6.5l4.5 2.5 2.5 4.5 5-12z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span class="contact-submit-label">Enviar mensaje</span>
+                  </button>
+                </form>
+                <div class="contact-success" id="contactSuccess">
+                  <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="15" stroke="currentColor" stroke-width="1.4"/><path d="M10 16l4 4 8-8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <p class="contact-success-title">¡Mensaje enviado!</p>
+                  <p class="contact-success-desc">Gracias por escribirme. Te responderé a la brevedad.</p>
+                </div>
+              </div>
+
+              <!-- WhatsApp -->
+              <div class="hablamos-card hablamos-card--wa">
+                <span class="hablamos-card-tag hablamos-card-tag--wa">Inicia tu proceso conmigo</span>
+                <p class="hablamos-card-desc">Si buscas agendar una sesión, realizar una entrevista inicial o conocer cómo trabajo en Crescendo Juntos, escríbeme por WhatsApp. Podemos coordinar una llamada para platicar sobre tus necesidades y resolver tus dudas de forma directa.</p>
+                <div class="hablamos-wa-spacer" aria-hidden="true"></div>
+                <a href="https://wa.me/5216645083342" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                  Enviar mensaje por WhatsApp
+                </a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <div class="modal-header">
+        <div class="modal-country-badge" id="modalBadge">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 0 1 10 10c0 5.52-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2zm0 2a8 8 0 0 0-8 8c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"></path><path d="M12 6v6l4 2"></path></svg>
+        </div>
+        <div class="modal-location">
+          <p class="modal-country" id="modalCountry">País</p>
+          <h3 class="modal-title" id="modalTitle">Ciudad</h3>
+        </div>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-details" id="modalDetails"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* ── Formulario de contacto via Formspree ── */
+    document.getElementById('contactForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const form    = e.target;
+      const btn     = document.getElementById('contactSubmit');
+      const errEl   = document.getElementById('contactError');
+      const success = document.getElementById('contactSuccess');
+
+      btn.disabled = true;
+      btn.querySelector('.contact-submit-label').textContent = 'Enviando…';
+      errEl.hidden = true;
+
+      try {
+        const res = await fetch('https://formspree.io/f/mlgabvdd', {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: new FormData(form)
+        });
+
+        if (res.ok) {
+          form.style.display = 'none';
+          success.classList.add('is-visible');
+        } else {
+          const data = await res.json().catch(() => ({}));
+          errEl.textContent = (data.errors || [{}])[0]?.message || 'Ocurrió un error. Intenta de nuevo.';
+          errEl.style.display = 'block';
+          btn.disabled = false;
+          btn.querySelector('.contact-submit-label').textContent = 'Enviar mensaje';
+        }
+      } catch (_) {
+        errEl.textContent = 'No se pudo enviar. Revisa tu conexión e intenta de nuevo.';
+        errEl.style.display = 'block';
+        btn.disabled = false;
+        btn.querySelector('.contact-submit-label').textContent = 'Enviar mensaje';
+      }
+    });
+  </script>
+  <script src="https://unpkg.com/three"></script>
+  <script src="https://unpkg.com/globe.gl"></script>
+  <script src="js/globe.js"></script>
+  <script>
+    /* Notas orbitando la imagen del hero */
+    (function() {
+      const heroNotes = ['♪','♫','♬','𝄞','♩','♪','♫','♬','𝄢','♩'];
+      const heroRing  = document.getElementById('heroNotesRing');
+      heroNotes.forEach((n, i) => {
+        const el = document.createElement('span');
+        el.className  = 'hero-note';
+        el.textContent = n;
+        const total = heroNotes.length;
+        const angle = (360 / total) * i;
+        const dur   = 16 + (i % 4) * 3;
+        const delay = -(dur / total) * i;
+        el.style.cssText = `--angle:${angle}deg;--duration:${dur}s;--delay:${delay}s;--size:${1.2+(i%3)*0.4}rem;--opacity:${0.4+(i%3)*0.15}`;
+        heroRing.appendChild(el);
+      });
+    })();
+  </script>
+  <script>
+    /* Notas musicales orbitando */
+    const notes = ['♩','♪','♫','♬','𝄞','𝄢','♩','♪','♫','♬','𝄞','♪'];
+    const ring  = document.getElementById('notesRing');
+    notes.forEach((n, i) => {
+      const el = document.createElement('span');
+      el.className  = 'mt-note';
+      el.textContent = n;
+      const total = notes.length;
+      const angle = (360 / total) * i;
+      const dur   = 18 + (i % 4) * 3;
+      const delay = -(dur / total) * i;
+      el.style.cssText = `--angle:${angle}deg;--duration:${dur}s;--delay:${delay}s;--size:${0.9+(i%3)*0.2}rem;--opacity:${0.28+(i%3)*0.18}`;
+      ring.appendChild(el);
+    });
+  </script>
+</body>
+</html>
